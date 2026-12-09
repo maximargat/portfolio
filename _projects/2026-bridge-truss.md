@@ -4,8 +4,8 @@ title: Pedestrial Bridge Problem (ENGRD2020)
 description: Statics Truss / Statically Indeterminate System Design Challenge
 technologies:
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/IMG_8128.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+image: /assets/images/IMG_8128-padded.jpg
+imagealt: The final bridge design, drawn in a notebook.
 ---
 
 **Project Description.**
