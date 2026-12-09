@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+I'm currently taking Statics, and I'm enrolled in Intro to Mechanical Design and Lasers and Photonics in the spring. I have experience with supervised machine learning through a summer internship, working as part of a team from my membership in my high school's robotics team, and hands-on machining / design / iteration. Currently looking for an internship / opportunity related to automotive, aerospace, or additive manufacturing.
