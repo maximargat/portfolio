@@ -23,6 +23,6 @@ sitemap: false
 ![]({{ "/assets/images/IMG_8125.JPG" | relative_url }})
 ![]({{ "/assets/images/IMG_8126.JPG" | relative_url }})
 
-[Back to the main page](/projects/2026-bridge-truss/)
+[Back to the main page]({{ "/projects/2026-bridge-truss/" | relative_url }})
 
 </article>

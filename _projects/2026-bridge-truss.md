@@ -60,4 +60,4 @@ I didn't account for stress due to thermal expansion because the other end of th
 
 
 
-[See all my work for this project →](/projects/2026-bridge-truss/work/)
+[See all my work for this project →]({{ "/projects/2026-bridge-truss/work/" | relative_url }})
