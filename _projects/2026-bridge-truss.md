@@ -4,7 +4,7 @@ title: Pedestrial Bridge Problem (ENGRD2020)
 description: Statics Truss / Statically Indeterminate System Design Challenge
 technologies:
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
+image: /assets/images/IMG_8128.jpg
 imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
 ---
 
@@ -13,6 +13,9 @@ imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tub
 This end-of-semester project tasked me with designing a truss for a pedestrian bridge. It must abide by the below design requirements, while supporting a 30kN uniformly distributed load across its length (equal to a 170lb per foot of bridge), and its own weight. Though the problem called for a truss, I would not have been able to use simplified truss analysis because we did have to take deformation and the weight of the truss itself into account. Aside from this, we were also tasked with using as little material as we could.
 
 **Requirements**
+
+| Requirement | Detail |
+|------------|--------|
 | Bridge Span | 12.0 m |
 | Truss Height | 2.0m - 3.0m |
 | Min. Factor of Safety | 2.0 |
@@ -21,9 +24,11 @@ This end-of-semester project tasked me with designing a truss for a pedestrian b
 | Structural Configuration | Planar, Pin-Jointed Truss |
 
 **Initial Thoughts**
+
 I drew up a bridge with a truss of three triangles being 60 degrees from the vertical, but realized the math would be too complicated. Then, I drew up a simple bridge with a truss of all diagonal members being at 45 degrees, reaching 3.0m high, and a beam onto which the load was applied. I chose this because it would minimize the length of the top member, protecting it against buckling. 45 degrees is also as "vertical" as the height limit allowed me to go, with vertical truss members being desirable because smaller angles require higher tensions to achieve the same vertical force component (and cause unnecessary stress elsewhere). I also drew fully vertical zero-force-members to hold up the beam, which I initially removed to make the math easier. I figured that I would add them back later if I needed them (which I didn't need to do). This design worked very well for me, and I stuck with it.
 
 **Material Choice**
+
 For this design, I decided to use rolled-steel I beams, as those would be standardized and commercially available, and perform similarly in tension / compression. The textbook also contains an appendix with all sizes and their geometric properties, which made my life a lot easier.
 
 **The math, setup**
@@ -42,6 +47,7 @@ I then made sure that the max normal stress in the beam wasn't too high, adding 
 
 
 **Reflection**
+
 I think I managed to strike a very good balance between strength and cost. I figured out that the beam's deflection without the truss would have been something like 80mm, so the truss does a lot of the work, meaning I didn't choose too thick of a bottom beam. When I was selecting truss elements, I commonly found myself looking for the lightest possible thing on the page, having to go to the S Beams twice because everything on the wide flange beams page was overkill. Because of this, I think that this truss shape is pretty optimized for what it has to do. 
 
 I didn't account for stress due to thermal expansion because the other end of the bridge was supported by a roller. Realistically, however, such a bridge would be supported with two pins or two fixed connections. Because of this, I wouldn't make the road surface out of concrete, but rather something like wood / steel "planks". Cold weather would pull the bridge apart, and concrete performs far worse under tension than compression, or than the steel would. A planks type design would just have the holes between the planks marginally thinner / wider instead of carrying stress.
@@ -53,3 +59,5 @@ I didn't account for stress due to thermal expansion because the other end of th
 
 
 
+
+[See all my work for this project →](/projects/2026-bridge-truss/work/)
